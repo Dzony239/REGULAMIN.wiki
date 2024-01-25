@@ -122,3 +122,24 @@ RZĄDOWY §8
 4.Zakazuje się nagrywania rozmów z kanałów oraz upubliczniania ich.
 ​
 POJĘCIA §9
+
+Out of Character (OOC) - Świat poza grą.
+In Character (IC) - Świat w grze.
+Imersja - Wczucie się w swoją postać tzn. jeżeli twoja postać pochodzi z Angli to odgrywasz angielski akcent.
+Lowrp - Prezentowanie niskiego poziomu rp.
+Failrp - Błędne odegranie jakiejś akcji.
+Fail Driving (FD) - Poruszanie się pojazdem w miejscach do niego nie przystosowanych.
+Roleplay (RP) - Odgrywanie oraz wzorowanie się na prawdziwym życiu.
+Random Death Match (RDM) - Zabicie kogoś bez powodu.
+Vehicle Death Match (VDM) - Przejechanie kogoś bez powodu.
+Wyjście z Roli (WZR) - Np. mówienie rzeczy w grze, związanych ze światem poza grą.
+Character Kill (CK) - Uśmiercenie postaci.
+Force Character Kill (FCK) - Uśmiercenie postaci na siłę. Zazwyczaj bez zgody administracji.
+Brutally Wounded (BW) - Stan w którym leżysz po strzale.
+Revenge Kill (RK) - Zemszczenie się na jakiejść postaci mimo amnezji.
+Rape Sex (RS) - Odegranie gwałtu.
+Lootrp - Okradnięcie gracze z przemiotów bez powodu rp.
+Combat Log (CL) - Wyjście z gry podczas akcji rp.
+Cob Baiting (CB) - Na siłe przeszkadzanie policji np. jeżdżenie, wyzywanie itp.
+Fearrp - Nie odgrywanie strachu.
+Celebrity Name (CN) - Używanie Imienie oraz Nazwiska osoby znanej.
